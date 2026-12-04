@@ -9,7 +9,7 @@
 ---
 
 ## 👩🏻‍💻 Sobre mí
-Soy estudiante de Analista Programador Universitario en la UNLP. Hace un año completé la carrera de Java en Educación IT. Disfruto programar, resolver problemas y dar una mano trabajando en equipo.
+Soy estudiante de Analista Programador Universitario en la UNLP. Hace dos años completé la carrera de Java en Educación IT. Disfruto programar, resolver problemas y dar una mano trabajando en equipo.
 
 ---
 
@@ -55,6 +55,9 @@ Acá voy subiendo los parciales y ejercicios que resuelvo en la UNLP.
 #### Taller de Programación
 * [Prácticas de Parciales](https://github.com/oderayferrer/Taller-de-Programacion)
 
+#### Arquitectura de Computadoras
+* [Repositorio de la materia](https://github.com/oderayferrer/Arquitectura_De_Computadoras)
+
 ### 📂 Segundo Año
 
 #### Algoritmos y Estructuras de Datos
@@ -63,6 +66,12 @@ Acá voy subiendo los parciales y ejercicios que resuelvo en la UNLP.
 
 #### Seminario de Lenguaje .NET
 * [Trabajo Práctico Final Fase 1](https://github.com/oderayferrer/Trabajo-Final-Parte1-.NET)
+
+#### Ingeniería de Software 1
+* [Repositorio de la materia](https://github.com/oderayferrer/Ingenieria-de-Software)
+
+#### Orientación a Objetos 1
+* [Repositorio de la materia](https://github.com/oderayferrer/OrientacionAObjetos1)
 
 ---
 

@@ -52,6 +52,8 @@ Acá voy subiendo los parciales y ejercicios que resuelvo en la UNLP.
 
 ### 📂 Primer Año
 
+### 🗓️ Segundo Cuatrimestre
+
 #### Taller de Programación
 * [Prácticas de Parciales](https://github.com/oderayferrer/Taller-de-Programacion)
 
@@ -59,6 +61,8 @@ Acá voy subiendo los parciales y ejercicios que resuelvo en la UNLP.
 * [Repositorio de la materia](https://github.com/oderayferrer/Arquitectura_De_Computadoras)
 
 ### 📂 Segundo Año
+
+### 🗓️ Primer Cuatrimestre
 
 #### Algoritmos y Estructuras de Datos
 * [Prácticas de Parciales](https://github.com/oderayferrer/Mis-Parciales-Practica-UNLP/tree/main/Segundo%20A%C3%B1o/Algoritmos%20y%20Estructuras%20de%20Datos)
@@ -70,13 +74,16 @@ Acá voy subiendo los parciales y ejercicios que resuelvo en la UNLP.
 #### Fundamentos de la Organización de Datos
 * [Repositorio de la materia](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos)
 
+#### 🗓️ Segundo Cuatrimestre
+
 #### Ingeniería de Software 1
 * [Repositorio de la materia](https://github.com/oderayferrer/Ingenieria-de-Software)
 
 #### Orientación a Objetos 1
 * [Repositorio de la materia](https://github.com/oderayferrer/OrientacionAObjetos1)
 
-
+#### Introducción a los Sistemas Operativos
+* [Repositorio de la materia](https://github.com/oderayferrer/IntroduccionALosSistemasOperativos)
 ---
 
 ## 📫 Contacto
